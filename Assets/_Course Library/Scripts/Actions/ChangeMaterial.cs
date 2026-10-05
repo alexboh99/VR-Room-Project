@@ -39,7 +39,7 @@ public class ChangeMaterial : MonoBehaviour
     {
         usingOther = !usingOther;
 
-        if(usingOther)
+        if (usingOther)
         {
             meshRenderer.material = otherMaterial;
         }
@@ -48,4 +48,5 @@ public class ChangeMaterial : MonoBehaviour
             meshRenderer.material = originalMaterial;
         }
     }
+
 }
