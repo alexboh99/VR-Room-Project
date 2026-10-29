@@ -5,6 +5,9 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/VR Room.unity
+    guid: 27db7de597d97c24fb816fd22b8ecb07
   - enabled: 0
     path: Assets/_Course Library/Source Files/Sample Scenes/ModernRoom_Sample.unity
     guid: bbae9a62884d5c744bb7fed2e671b6a4
