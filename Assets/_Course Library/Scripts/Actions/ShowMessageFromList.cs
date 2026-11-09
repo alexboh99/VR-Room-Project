@@ -15,7 +15,7 @@ public class ShowMessageFromList : MonoBehaviour
     public UnityEvent OnComplete = new UnityEvent();
 
     [Tooltip("The list of messages that are shown")]
-    [TextArea] public List<string> messages = new List<string>();
+    public List<string> messages = new List<string>();
 
     private int index = 0;
 

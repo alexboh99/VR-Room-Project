@@ -41,12 +41,12 @@ public class TeleportAnchorWithFade : UnityEngine.XR.Interaction.Toolkit.Locomot
     private IEnumerator FadeSequence<T>(UnityAction<T> action, T args)
         where T : BaseInteractionEventArgs
     {
-    //    fadeCanvas.QuickFadeIn();
+        fadeCanvas.QuickFadeIn();
 
         yield return fadeCanvas.CurrentRoutine;
         action.Invoke(args);
 
-    //    fadeCanvas.QuickFadeOut();
+        fadeCanvas.QuickFadeOut();
     }
 }
 
