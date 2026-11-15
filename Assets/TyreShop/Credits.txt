@@ -1,0 +1,10 @@
+Tyre Shop Simulator - asset credits
+
+Kenney - Car Kit (CC0) - https://www.kenney.nl/assets/car-kit
+Quaternius - Realistic Car Pack (CC0) - https://quaternius.itch.io/lowpoly-cars
+Quaternius - Tires (CC0) - https://poly.pizza/m/mmq7GmG1AK
+CreativeTrio - Wrench (CC0) - https://poly.pizza/m/POJHQLnLvB
+sirkitree - Workbench (CC-BY) - https://poly.pizza/m/24I9X8aeWTR
+Devils Garage - Low Poly Pixel3D Mechanic's Toolset (free licence, no redistribution) - https://devilsworkshop.itch.io/low-poly-pixel-3d-mechanics-tool-set-asset-pack
+
+Garage building, car lift, tyre rack, dunk tank, counter and tool cart built in Unity.
