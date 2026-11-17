@@ -41,5 +41,6 @@ public class LiftController : MonoBehaviour
         }
 
         animator.Play("LiftUp", 0, progress);
+
     }
 }

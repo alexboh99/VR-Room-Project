@@ -26009,7 +26009,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1931843276800975295, guid: 8d427df69ab88d14890edaceac0f5cc9, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2255220502859094939, guid: 8d427df69ab88d14890edaceac0f5cc9, type: 3}
       propertyPath: m_Name
