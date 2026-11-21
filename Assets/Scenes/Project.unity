@@ -3322,8 +3322,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'New job: the front-left tyre has a puncture. Raise the car with the green
-    button, then take the nut off the front-left wheel.'
+  m_text: diawudiwjifjiaaosdipwod
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -7692,7 +7691,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: A customer's car is in with a flat tyre. Fix it and get paid.
+  m_text: udwdaiwdjw
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -9939,7 +9938,7 @@ ParticleSystem:
         m_RotationOrder: 4
     startSizeY:
       serializedVersion: 2
-      minMaxState: 0
+      minMaxState: 3
       scalar: 1
       minScalar: 1
       maxCurve:
@@ -9992,7 +9991,7 @@ ParticleSystem:
         m_RotationOrder: 4
     startSizeZ:
       serializedVersion: 2
-      minMaxState: 0
+      minMaxState: 3
       scalar: 1
       minScalar: 1
       maxCurve:
@@ -18432,16 +18431,16 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   messages:
-  - Press Start Shift to begin.
-  - 'New job: the front-left tyre has a puncture. Raise the car with the green button,
-    then take the nut off the front-left wheel.'
-  - Nut off. Now pull the front-left wheel off.
-  - Dunk the wheel in the water tank to find the leak.
-  - Bubbles! That's the hole. Push a puncture plug in from the stand.
-  - Plugged. Put the wheel back on the car.
+  - Press Start Shift
+  - Car in with a flat on the front left. Green button lifts it, then get the nut
+    off
+  - Nut's off. Pull the wheel off
+  - Dunk the wheel in the tank to find the leak
+  - There's the hole. Grab a plug off the stand and stick it in
+  - Plugged. Put the wheel back on the car
   - Now put the nut back on.
-  - All done. Lower the car with the red button, then tap the till to get paid.
-  - "Job done! You earned \u20AC40."
+  - Done. Red button to lower it, then tap the till
+  - "Job done! You got \u20AC40."
 --- !u!224 &841568758
 RectTransform:
   m_ObjectHideFlags: 0
@@ -18484,7 +18483,7 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
+  m_PresetInfoIsWorld: 1
 --- !u!223 &841568760
 Canvas:
   m_ObjectHideFlags: 0
@@ -27131,7 +27130,7 @@ ParticleSystem:
         m_RotationOrder: 4
     startSizeY:
       serializedVersion: 2
-      minMaxState: 0
+      minMaxState: 3
       scalar: 1
       minScalar: 1
       maxCurve:
@@ -27184,7 +27183,7 @@ ParticleSystem:
         m_RotationOrder: 4
     startSizeZ:
       serializedVersion: 2
-      minMaxState: 0
+      minMaxState: 3
       scalar: 1
       minScalar: 1
       maxCurve:
